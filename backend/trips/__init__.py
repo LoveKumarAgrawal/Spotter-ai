@@ -1,0 +1,3 @@
+"""
+trips app package init
+"""
